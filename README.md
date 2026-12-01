@@ -1,7 +1,7 @@
 # Hi, I'm Liz (Ziyu Li) 👋
 
 Computer Science student at **Cornell University** (Class of 2030). I love designing algorithms,
-especially in **reinforcement learning**, **probability**, and **discrete math**, and building
+especially in **reinforcement learning**, and **probability**, and building
 products where those algorithms meet real users.
 
 ### 🔨 What I'm building
